@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+.env/
+.venv/
+
+.vscode/
+
+# PyTorch models (optional)
+models/*.pth
+
+.DS_Store
